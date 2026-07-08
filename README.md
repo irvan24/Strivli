@@ -1,1 +1,1 @@
-# Strivly
+# Strivli
